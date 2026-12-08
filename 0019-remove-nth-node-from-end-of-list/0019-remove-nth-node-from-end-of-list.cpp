@@ -27,8 +27,8 @@ public:
             return head->next;
         }
 
-
-        // Step 3: Find previous node of the node to delete
+        else{
+            // Step 3: Find previous node of the node to delete
         int position = length - n;
 
         temp = head;
@@ -37,10 +37,10 @@ public:
             temp = temp->next;
             position--;
         }
-
-
+        
         // Step 4: Delete node
         temp->next = temp->next->next;
+        }
 
 
         return head;
